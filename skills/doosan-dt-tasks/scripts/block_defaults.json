@@ -1,0 +1,4279 @@
+{
+ "source": {
+  "app": "Dr.Dart-Platform 3.7.1",
+  "model": "M0609",
+  "moduleVersion": "6.0.17",
+  "sdkVersion": "6"
+ },
+ "document": {
+  "application": "task-editor",
+  "data": {
+   "project": {
+    "name": "kitchen-sink",
+    "model": "M0609",
+    "fileParameter": "robot-param-01",
+    "createDate": "2026.12.01 22:40:54",
+    "updateDate": "2026.12.01 22:40:54",
+    "systemVariable": "[]"
+   },
+   "taskList": [],
+   "userCommands": [],
+   "moduleVersion": "6.0.17",
+   "sdkVersion": "6",
+   "systemVariableByProject": [],
+   "monitoringVarList": [],
+   "migratedByDartBridge": false
+  }
+ },
+ "beforeStartFolder": {
+  "type": "folder",
+  "groupType": "folderCommand",
+  "name": "Folder",
+  "annotation": "",
+  "color": "#678FBA",
+  "enableHighlight": true,
+  "isBookmarked": false,
+  "checked": false,
+  "propertyType": "PARAMETERS",
+  "canAddMoreProperty": false,
+  "canDrop": false,
+  "properties": {
+   "folderName": "Before Start"
+  },
+  "disabled": false,
+  "isExpanded": true,
+  "skipPoint": false,
+  "breakPoint": false,
+  "supress": false,
+  "elapseTime": 0,
+  "renderIndex": 0,
+  "path": "",
+  "unsupported": false,
+  "childIds": [],
+  "id": "",
+  "parentId": "",
+  "childrens": []
+ },
+ "blocks": {
+  "add_signal": {
+   "type": "add_signal",
+   "groupType": "signalCommand",
+   "name": "Add Signal",
+   "annotation": "",
+   "color": "#0D4E95",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/tp_log-message-8427352.html",
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "properties": {
+    "comment": "",
+    "annotation": ""
+   },
+   "disabled": false,
+   "signalType": 4,
+   "settingMethod": "default",
+   "defaultProperties": {
+    "digitalData": {},
+    "analogData": {
+     "items": [
+      {
+       "portNo": 1,
+       "analogType": 1,
+       "analogValue": "0",
+       "variable": null,
+       "errors": {
+        "analogValue": "",
+        "variable": ""
+       }
+      }
+     ]
+    },
+    "ethernetIPData": {
+     "items": [
+      {
+       "dataType": 0,
+       "addressType": 1,
+       "signalAddress": "",
+       "value": "",
+       "variable": null,
+       "errors": {
+        "signalAddress": "",
+        "value": "",
+        "variable": ""
+       }
+      }
+     ]
+    },
+    "modbusTCPData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "502",
+     "dataType": "",
+     "signalAddress": "",
+     "slaveId": "255",
+     "multipleSignalAddress": [],
+     "startAddress": "",
+     "count": "1",
+     "value": "",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "variable": null,
+     "waitTime": 0,
+     "isWaitTimeToggleActive": false,
+     "selectedAddressInMultiple": -1,
+     "isSetInitialValue": true,
+     "errors": {
+      "signalAddress": "",
+      "multipleSignalAddress": [],
+      "slaveId": "",
+      "value": "",
+      "multipleValue": [],
+      "connectionName": "",
+      "startAddress": "",
+      "count": "",
+      "commandIdOfConnectionName": "",
+      "variable": ""
+     }
+    },
+    "modbusRTUData": {
+     "baudRate": 115200,
+     "byteSize": 8,
+     "portType": "",
+     "parityBit": 0,
+     "stopBit": 1,
+     "dataType": null,
+     "signalAddress": null,
+     "slaveId": null,
+     "multipleSignalAddress": [],
+     "multipleValue": [],
+     "count": 1,
+     "value": "",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "variable": null,
+     "serialList": null,
+     "waitTime": 0,
+     "isWaitTimeToggleActive": false,
+     "selectedAddressInMultiple": -1,
+     "isSetInitialValue": true,
+     "errors": {
+      "signalAddress": "",
+      "multipleSignalAddress": [],
+      "slaveId": "",
+      "value": "",
+      "multipleValue": [],
+      "connectionName": "",
+      "startAddress": "",
+      "count": "",
+      "commandIdOfConnectionName": "",
+      "variable": ""
+     }
+    },
+    "focasData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "8193",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "timeout": "0.01",
+     "hasTimeout": true,
+     "addressType": "",
+     "startAddress": "",
+     "bitOffset": "0",
+     "dataType": 0,
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": ""
+     }
+    },
+    "tcpClientData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "502",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "isDataSizeActive": false,
+     "isWaitTimeActive": true,
+     "dataSize": "",
+     "waitTime": "0.01",
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": "",
+      "dataSize": "",
+      "waitTime": ""
+     }
+    },
+    "tcpServerData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "1024",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "isDataSizeActive": false,
+     "isWaitTimeActive": true,
+     "dataSize": "",
+     "waitTime": "0.01",
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": "",
+      "dataSize": "",
+      "waitTime": "",
+      "port": ""
+     }
+    },
+    "serialData": {
+     "baudRate": 115200,
+     "byteSize": 8,
+     "portType": "",
+     "parityBit": 0,
+     "stopBit": 1,
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "serialList": null,
+     "isDataSizeActive": false,
+     "isWaitTimeActive": true,
+     "dataSize": "",
+     "waitTime": "0.01",
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": "",
+      "dataSize": "",
+      "waitTime": ""
+     }
+    }
+   },
+   "moduleProperties": {
+    "digitalData": {},
+    "analogData": {
+     "items": [
+      {
+       "portNo": 1,
+       "analogType": 1,
+       "analogValue": "0",
+       "variable": null,
+       "errors": {
+        "analogValue": "",
+        "variable": ""
+       }
+      }
+     ]
+    },
+    "ethernetIPData": {
+     "items": [
+      {
+       "dataType": 0,
+       "addressType": 1,
+       "signalAddress": "",
+       "value": "",
+       "variable": null,
+       "errors": {
+        "signalAddress": "",
+        "value": "",
+        "variable": ""
+       }
+      }
+     ]
+    },
+    "modbusTCPData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "502",
+     "dataType": "",
+     "signalAddress": "",
+     "slaveId": "255",
+     "multipleSignalAddress": [],
+     "startAddress": "",
+     "count": "1",
+     "value": "",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "variable": null,
+     "waitTime": 0,
+     "isWaitTimeToggleActive": false,
+     "selectedAddressInMultiple": -1,
+     "isSetInitialValue": true,
+     "errors": {
+      "signalAddress": "",
+      "multipleSignalAddress": [],
+      "slaveId": "",
+      "value": "",
+      "multipleValue": [],
+      "connectionName": "",
+      "startAddress": "",
+      "count": "",
+      "commandIdOfConnectionName": "",
+      "variable": ""
+     }
+    },
+    "modbusRTUData": {
+     "baudRate": 115200,
+     "byteSize": 8,
+     "portType": "",
+     "parityBit": 0,
+     "stopBit": 1,
+     "dataType": null,
+     "signalAddress": null,
+     "slaveId": null,
+     "multipleSignalAddress": [],
+     "multipleValue": [],
+     "count": 1,
+     "value": "",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "variable": null,
+     "serialList": null,
+     "waitTime": 0,
+     "isWaitTimeToggleActive": false,
+     "selectedAddressInMultiple": -1,
+     "isSetInitialValue": true,
+     "errors": {
+      "signalAddress": "",
+      "multipleSignalAddress": [],
+      "slaveId": "",
+      "value": "",
+      "multipleValue": [],
+      "connectionName": "",
+      "startAddress": "",
+      "count": "",
+      "commandIdOfConnectionName": "",
+      "variable": ""
+     }
+    },
+    "focasData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "8193",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "timeout": "0.01",
+     "hasTimeout": true,
+     "addressType": "",
+     "startAddress": "",
+     "bitOffset": "0",
+     "dataType": 0,
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": ""
+     }
+    },
+    "tcpClientData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "502",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "isDataSizeActive": false,
+     "isWaitTimeActive": true,
+     "dataSize": "",
+     "waitTime": "0.01",
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": "",
+      "dataSize": "",
+      "waitTime": ""
+     }
+    },
+    "tcpServerData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "1024",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "isDataSizeActive": false,
+     "isWaitTimeActive": true,
+     "dataSize": "",
+     "waitTime": "0.01",
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": "",
+      "dataSize": "",
+      "waitTime": "",
+      "port": ""
+     }
+    },
+    "serialData": {
+     "baudRate": 115200,
+     "byteSize": 8,
+     "portType": "",
+     "parityBit": 0,
+     "stopBit": 1,
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "serialList": null,
+     "isDataSizeActive": false,
+     "isWaitTimeActive": true,
+     "dataSize": "",
+     "waitTime": "0.01",
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": "",
+      "dataSize": "",
+      "waitTime": ""
+     }
+    }
+   },
+   "moduleName": "",
+   "packageName": "",
+   "iconPath": "",
+   "uninstalled": false,
+   "deviceName": "",
+   "alias": "",
+   "aliasUniqueId": "",
+   "deviceModuleData": "",
+   "errors": {},
+   "createdAt": "Tue Dec 01 2026 22:39:47 GMT-0500 (Eastern Standard Time)",
+   "isPasted": false,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "break": {
+   "type": "break",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/break-8428092.html",
+   "groupType": "flowControlCommand",
+   "name": "Break",
+   "annotation": "",
+   "color": "#678FBA",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "EMPTY",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "properties": {},
+   "generateCommandNameOnly": true,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "call_sub_task": {
+   "type": "call_sub_task",
+   "groupType": "flowControlCommand",
+   "name": "Call Sub Task",
+   "annotation": "",
+   "color": "#678FBA",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "properties": {
+    "taskName": ""
+   },
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "callsub": {
+   "type": "callsub",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/function-syntax-8428056.html",
+   "groupType": "flowControlCommand",
+   "name": "Call Sub",
+   "annotation": "",
+   "color": "#678FBA",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "properties": {
+    "subroutineName": ""
+   },
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "compliance": {
+   "type": "compliance",
+   "color": "#F14C4C",
+   "name": "Compliance",
+   "groupType": "forceControlCommand",
+   "disabled": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "properties": {
+    "customModule": "default",
+    "mode": "on",
+    "pkgName": "",
+    "stiffness": {
+     "x": 3000,
+     "y": 3000,
+     "z": 3000,
+     "a": 200,
+     "b": 200,
+     "c": 200
+    },
+    "complianceTime": 0
+   },
+   "annotation": "",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "continue": {
+   "type": "continue",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/continue-8428095.html",
+   "groupType": "flowControlCommand",
+   "name": "Continue",
+   "annotation": "",
+   "color": "#678FBA",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "EMPTY",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "properties": {},
+   "generateCommandNameOnly": true,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "custom_code": {
+   "type": "custom_code",
+   "groupType": "otherCommand",
+   "name": "Custom Code",
+   "annotation": "",
+   "color": "#0D4E95",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "CODE EDITOR",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "properties": {
+    "codeMode": "SINGLE",
+    "singleCode": "",
+    "multiCode": "",
+    "errorLineMultiCode": null,
+    "warningLineMultiCode": null,
+    "errorMissingVariableMultiCode": {
+     "lineError": null
+    },
+    "errorSelectedNameSingle": "",
+    "errorSelectedNameMulti": ""
+   },
+   "disabled": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isError": false,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "define": {
+   "type": "define",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/variable-13668521.html",
+   "groupType": "otherCommand",
+   "name": "Define",
+   "annotation": "",
+   "color": "#0D4E95",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "VARIABLE",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "properties": {
+    "value": []
+   },
+   "variables": [
+    {
+     "id": 0,
+     "name": "",
+     "value": ""
+    }
+   ],
+   "disabled": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "delete_signal": {
+   "type": "delete_signal",
+   "groupType": "signalCommand",
+   "name": "Delete Signal",
+   "annotation": "",
+   "color": "#0D4E95",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/tp_log-message-8427352.html",
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "properties": {
+    "comment": ""
+   },
+   "disabled": false,
+   "connectionName": "",
+   "commandIdOfConnectionName": "",
+   "iconPath": "",
+   "createdAt": "",
+   "isPasted": false,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "else": {
+   "type": "else",
+   "name": "Else",
+   "groupType": "flowControlCommand",
+   "annotation": "",
+   "color": "#678FBA",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "canDrop": true,
+   "path": "",
+   "isExpanded": true,
+   "properties": {},
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "elseif": {
+   "type": "elseif",
+   "name": "Else If",
+   "groupType": "flowControlCommand",
+   "annotation": "",
+   "color": "#678FBA",
+   "enableHighlight": true,
+   "isBookmarked": true,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "canDrop": true,
+   "isExpanded": true,
+   "disabled": false,
+   "properties": {
+    "value": "",
+    "errorSelectedName": ""
+   },
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "checked": false,
+   "isError": false,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "endif": {
+   "type": "endif",
+   "name": "End If",
+   "groupType": "flowControlCommand",
+   "annotation": "",
+   "color": "#678FBA",
+   "enableHighlight": false,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "isExpanded": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "renderIndex": 0,
+   "path": "",
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "endmain": {
+   "type": "endmain",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/function-13668524.html",
+   "groupType": "main",
+   "name": "End Main Sub",
+   "color": "#4D5664",
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "annotation": "",
+   "isBookmarked": false,
+   "checked": false,
+   "path": "",
+   "isEndCommand": true,
+   "renderIndex": 0,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "endrepeat": {
+   "type": "endrepeat",
+   "groupType": "flowControlCommand",
+   "name": "End Repeat",
+   "annotation": "",
+   "color": "#678FBA",
+   "enableHighlight": false,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "isExpanded": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "renderIndex": 0,
+   "path": "",
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "endsub": {
+   "type": "endsub",
+   "groupType": "flowControlCommand",
+   "name": "End Sub",
+   "annotation": "",
+   "color": "#678FBA",
+   "enableHighlight": false,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "isExpanded": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "renderIndex": 0,
+   "path": "",
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "endsubtask": {
+   "type": "endsubtask",
+   "groupType": "flowControlCommand",
+   "name": "Sub Task End",
+   "annotation": "",
+   "color": "#678FBA",
+   "enableHighlight": false,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "isExpanded": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "renderIndex": 0,
+   "path": "",
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "endthread": {
+   "type": "endthread",
+   "groupType": "flowControlCommand",
+   "name": "End Thread",
+   "annotation": "",
+   "color": "#678FBA",
+   "enableHighlight": false,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "isExpanded": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "renderIndex": 0,
+   "path": "",
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "exit": {
+   "type": "exit",
+   "groupType": "flowControlCommand",
+   "name": "Exit",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/exit-8427396.html",
+   "annotation": "",
+   "color": "#678FBA",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "EMPTY",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "properties": {},
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "folder": {
+   "type": "folder",
+   "groupType": "folderCommand",
+   "name": "Folder",
+   "annotation": "",
+   "color": "#678FBA",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "properties": {
+    "folderName": ""
+   },
+   "disabled": false,
+   "isExpanded": true,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "force": {
+   "type": "force",
+   "color": "#F14C4C",
+   "name": "Force",
+   "groupType": "forceControlCommand",
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "properties": {
+    "loadControlType": "default",
+    "packageName": "",
+    "mode": "Off",
+    "posDesiredForce": {
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "orientationType": 1
+    },
+    "targetDirection": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "relativeMode": false,
+    "settingTime": 0
+   },
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "get_signal": {
+   "type": "get_signal",
+   "groupType": "signalCommand",
+   "name": "Get Signal",
+   "annotation": "",
+   "color": "#0D4E95",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/tp_log-message-8427352.html",
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "properties": {
+    "comment": ""
+   },
+   "disabled": false,
+   "signalType": 1,
+   "settingMethod": "default",
+   "defaultProperties": {
+    "digitalData": {
+     "diItems": [
+      {
+       "type": 0,
+       "gpioIndex": 0,
+       "name": ""
+      }
+     ],
+     "variables": [
+      null
+     ]
+    },
+    "analogData": {
+     "items": [
+      {
+       "portNo": 1,
+       "analogType": 1,
+       "analogValue": "0",
+       "variable": null,
+       "errors": {
+        "analogValue": "",
+        "variable": ""
+       }
+      }
+     ]
+    },
+    "ethernetIPData": {
+     "items": [
+      {
+       "dataType": 0,
+       "addressType": 1,
+       "signalAddress": "",
+       "value": "",
+       "variable": null,
+       "errors": {
+        "signalAddress": "",
+        "value": "",
+        "variable": ""
+       }
+      }
+     ]
+    },
+    "modbusTCPData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "502",
+     "dataType": "",
+     "signalAddress": "",
+     "slaveId": "255",
+     "multipleSignalAddress": [],
+     "startAddress": "",
+     "count": "1",
+     "value": "",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "variable": null,
+     "waitTime": 0,
+     "isWaitTimeToggleActive": false,
+     "selectedAddressInMultiple": -1,
+     "isSetInitialValue": true,
+     "errors": {
+      "signalAddress": "",
+      "multipleSignalAddress": [],
+      "slaveId": "",
+      "value": "",
+      "multipleValue": [],
+      "connectionName": "",
+      "startAddress": "",
+      "count": "",
+      "commandIdOfConnectionName": "",
+      "variable": ""
+     }
+    },
+    "modbusRTUData": {
+     "baudRate": 115200,
+     "byteSize": 8,
+     "portType": "",
+     "parityBit": 0,
+     "stopBit": 1,
+     "dataType": null,
+     "signalAddress": null,
+     "slaveId": null,
+     "multipleSignalAddress": [],
+     "multipleValue": [],
+     "count": 1,
+     "value": "",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "variable": null,
+     "serialList": null,
+     "waitTime": 0,
+     "isWaitTimeToggleActive": false,
+     "selectedAddressInMultiple": -1,
+     "isSetInitialValue": true,
+     "errors": {
+      "signalAddress": "",
+      "multipleSignalAddress": [],
+      "slaveId": "",
+      "value": "",
+      "multipleValue": [],
+      "connectionName": "",
+      "startAddress": "",
+      "count": "",
+      "commandIdOfConnectionName": "",
+      "variable": ""
+     }
+    },
+    "focasData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "8193",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "timeout": "0.01",
+     "hasTimeout": true,
+     "addressType": "",
+     "startAddress": "",
+     "bitOffset": "0",
+     "dataType": 0,
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": ""
+     }
+    },
+    "tcpClientData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "502",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "isDataSizeActive": false,
+     "isWaitTimeActive": true,
+     "dataSize": "",
+     "waitTime": "0.01",
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": "",
+      "dataSize": "",
+      "waitTime": ""
+     }
+    },
+    "tcpServerData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "1024",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "isDataSizeActive": false,
+     "isWaitTimeActive": true,
+     "dataSize": "",
+     "waitTime": "0.01",
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": "",
+      "dataSize": "",
+      "waitTime": "",
+      "port": ""
+     }
+    },
+    "serialData": {
+     "baudRate": 115200,
+     "byteSize": 8,
+     "portType": "",
+     "parityBit": 0,
+     "stopBit": 1,
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "serialList": null,
+     "isDataSizeActive": false,
+     "isWaitTimeActive": true,
+     "dataSize": "",
+     "waitTime": "0.01",
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": "",
+      "dataSize": "",
+      "waitTime": ""
+     }
+    }
+   },
+   "moduleProperties": {
+    "digitalData": {
+     "diItems": [
+      {
+       "type": 0,
+       "gpioIndex": 0,
+       "name": ""
+      }
+     ],
+     "variables": [
+      null
+     ]
+    },
+    "analogData": {
+     "items": [
+      {
+       "portNo": 1,
+       "analogType": 1,
+       "analogValue": "0",
+       "variable": null,
+       "errors": {
+        "analogValue": "",
+        "variable": ""
+       }
+      }
+     ]
+    },
+    "ethernetIPData": {
+     "items": [
+      {
+       "dataType": 0,
+       "addressType": 1,
+       "signalAddress": "",
+       "value": "",
+       "variable": null,
+       "errors": {
+        "signalAddress": "",
+        "value": "",
+        "variable": ""
+       }
+      }
+     ]
+    },
+    "modbusTCPData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "502",
+     "dataType": "",
+     "signalAddress": "",
+     "slaveId": "255",
+     "multipleSignalAddress": [],
+     "startAddress": "",
+     "count": "1",
+     "value": "",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "variable": null,
+     "waitTime": 0,
+     "isWaitTimeToggleActive": false,
+     "selectedAddressInMultiple": -1,
+     "isSetInitialValue": true,
+     "errors": {
+      "signalAddress": "",
+      "multipleSignalAddress": [],
+      "slaveId": "",
+      "value": "",
+      "multipleValue": [],
+      "connectionName": "",
+      "startAddress": "",
+      "count": "",
+      "commandIdOfConnectionName": "",
+      "variable": ""
+     }
+    },
+    "modbusRTUData": {
+     "baudRate": 115200,
+     "byteSize": 8,
+     "portType": "",
+     "parityBit": 0,
+     "stopBit": 1,
+     "dataType": null,
+     "signalAddress": null,
+     "slaveId": null,
+     "multipleSignalAddress": [],
+     "multipleValue": [],
+     "count": 1,
+     "value": "",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "variable": null,
+     "serialList": null,
+     "waitTime": 0,
+     "isWaitTimeToggleActive": false,
+     "selectedAddressInMultiple": -1,
+     "isSetInitialValue": true,
+     "errors": {
+      "signalAddress": "",
+      "multipleSignalAddress": [],
+      "slaveId": "",
+      "value": "",
+      "multipleValue": [],
+      "connectionName": "",
+      "startAddress": "",
+      "count": "",
+      "commandIdOfConnectionName": "",
+      "variable": ""
+     }
+    },
+    "focasData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "8193",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "timeout": "0.01",
+     "hasTimeout": true,
+     "addressType": "",
+     "startAddress": "",
+     "bitOffset": "0",
+     "dataType": 0,
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": ""
+     }
+    },
+    "tcpClientData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "502",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "isDataSizeActive": false,
+     "isWaitTimeActive": true,
+     "dataSize": "",
+     "waitTime": "0.01",
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": "",
+      "dataSize": "",
+      "waitTime": ""
+     }
+    },
+    "tcpServerData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "1024",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "isDataSizeActive": false,
+     "isWaitTimeActive": true,
+     "dataSize": "",
+     "waitTime": "0.01",
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": "",
+      "dataSize": "",
+      "waitTime": "",
+      "port": ""
+     }
+    },
+    "serialData": {
+     "baudRate": 115200,
+     "byteSize": 8,
+     "portType": "",
+     "parityBit": 0,
+     "stopBit": 1,
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "serialList": null,
+     "isDataSizeActive": false,
+     "isWaitTimeActive": true,
+     "dataSize": "",
+     "waitTime": "0.01",
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": "",
+      "dataSize": "",
+      "waitTime": ""
+     }
+    }
+   },
+   "connectionName": "",
+   "moduleName": "",
+   "packageName": "",
+   "iconPath": "",
+   "uninstalled": false,
+   "deviceName": "",
+   "alias": "",
+   "aliasUniqueId": "",
+   "deviceModuleData": "",
+   "createdAt": "",
+   "isPasted": false,
+   "isError": false,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "global_variables": {
+   "type": "global_variables",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/variable-13668521.html",
+   "groupType": "otherCommand",
+   "name": "Global Variables",
+   "annotation": "",
+   "color": "#0D4E95",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "VARIABLE",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "properties": {
+    "value": []
+   },
+   "variables": [
+    {
+     "id": 0,
+     "name": "",
+     "value": ""
+    }
+   ],
+   "disabled": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "renderIndex": 0,
+   "path": "",
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "if": {
+   "type": "if",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/if-8428078.html",
+   "groupType": "flowControlCommand",
+   "name": "If",
+   "annotation": "",
+   "color": "#678FBA",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "PARAMETERS",
+   "propertyTypeGeneral": "GENERAL",
+   "canAddMoreProperty": false,
+   "canDrop": true,
+   "isExpanded": true,
+   "properties": {
+    "value": "",
+    "errorSelectedName": ""
+   },
+   "disabled": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isError": false,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "main": {
+   "type": "main",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/function-13668524.html",
+   "groupType": "main",
+   "name": "Main Sub",
+   "color": "#4D5664",
+   "enableHighlight": true,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "annotation": "",
+   "renderIndex": 0,
+   "canDrop": true,
+   "isBookmarked": false,
+   "checked": false,
+   "path": "",
+   "isExpanded": true,
+   "isShowParameterList": true,
+   "isMainLevel": true,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "properties": {
+    "disableInfinite": false,
+    "isRepeat": 0,
+    "repeatType": "REPEAT_NUMBER",
+    "repeatNumber": null,
+    "translationalVelocity": 250,
+    "translationalAcceleration": 1000,
+    "rotationalVelocity": 80.63,
+    "rotationalAcceleration": 322.5,
+    "velocity": 60,
+    "acceleration": 100,
+    "singularityHandling": "AUTO_AVOIDANCE",
+    "productName": "",
+    "productID": "",
+    "customerName": "",
+    "specialNote": "",
+    "operator": "",
+    "priority": "",
+    "createDate": "",
+    "startDate": "",
+    "targetDate": "",
+    "lastRunDate": "",
+    "desiredDate": "",
+    "finishDate": "",
+    "isTcpSpeedClamping": true,
+    "isUseTcpSpeedClamping": true,
+    "isTcpSpeedEnable": false,
+    "waitTime": 0,
+    "isWaitTimeToggleActive": false
+   },
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "move": {
+   "type": "move",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/movej-13682508.html",
+   "groupType": "moveCommand",
+   "name": "Move",
+   "properties": {
+    "annotation": "",
+    "moveType": "moveL",
+    "coordinates": 0,
+    "positionChk": "absolute",
+    "joint": {
+     "poseName": "default",
+     "isSystemVar": false,
+     "errorSelectedName": ""
+    },
+    "speedMoveJ": {
+     "tabIndex": 0,
+     "global": {
+      "linear": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        }
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        }
+       }
+      }
+     },
+     "local": {
+      "linear": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false
+       }
+      }
+     },
+     "seperate": {
+      "j1": {},
+      "j2": {},
+      "j3": {},
+      "j4": {},
+      "j5": {},
+      "j6": {}
+     },
+     "tabTime": {
+      "time": 1
+     }
+    },
+    "posx": {
+     "poseName": "default",
+     "isSystemVar": false,
+     "orientationType": 1,
+     "errorSelectedName": ""
+    },
+    "speedMoveL": {
+     "tabIndex": 0,
+     "global": {
+      "linear": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 250
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 1000
+       }
+      },
+      "rotational": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 80.63
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 322.5
+       }
+      }
+     },
+     "local": {
+      "linear": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 250
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 1000
+       }
+      },
+      "rotational": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 80.63
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 322.5
+       }
+      }
+     },
+     "tabTime": {
+      "time": 1
+     }
+    },
+    "operatingMode": "sync",
+    "radius": 0,
+    "tcpSpeedclamp": "global",
+    "velocity": -1,
+    "blendingMode": "duplicate",
+    "errorCoordinate": ""
+   },
+   "color": "#E87C2E",
+   "enableHighlight": true,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "annotation": "",
+   "canDrop": false,
+   "isBookmarked": false,
+   "checked": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isError": false,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "moveBMoveCSegment": {
+   "type": "moveBMoveCSegment",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/moveb-13682544.html",
+   "groupType": "moveCommand",
+   "name": "Segment 2",
+   "color": "#E87C2E",
+   "enableHighlight": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "annotation": "",
+   "canDrop": false,
+   "isBookmarked": false,
+   "checked": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "properties": {
+    "posx1": {
+     "poseName": "default",
+     "isSystemVar": false,
+     "orientationType": 1,
+     "errorSelectedName": ""
+    },
+    "posx2": {
+     "poseName": "default",
+     "isSystemVar": false,
+     "orientationType": 1,
+     "errorSelectedName": ""
+    },
+    "radius": 0,
+    "positionChk": "absolute",
+    "coordinates": 0
+   },
+   "isError": false,
+   "propertyLabel": "Move B (Blend)",
+   "propertySubtitle": "title_segment 2 : title_move_c",
+   "renderIndex": 0,
+   "path": "",
+   "id": "",
+   "childIds": [],
+   "parentId": "",
+   "childrens": []
+  },
+  "moveBMoveLSegment": {
+   "type": "moveBMoveLSegment",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/moveb-13682544.html",
+   "groupType": "moveCommand",
+   "name": "Segment 1",
+   "color": "#E87C2E",
+   "enableHighlight": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "annotation": "",
+   "canDrop": false,
+   "isBookmarked": false,
+   "checked": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "properties": {
+    "posx": {
+     "poseName": "default",
+     "isSystemVar": false,
+     "orientationType": 1,
+     "errorSelectedName": ""
+    },
+    "radius": 0,
+    "positionChk": "absolute",
+    "coordinates": 0
+   },
+   "isError": false,
+   "propertyLabel": "Move B (Blend)",
+   "propertySubtitle": "title_segment 1 : title_move_l",
+   "renderIndex": 0,
+   "path": "",
+   "id": "",
+   "childIds": [],
+   "parentId": "",
+   "childrens": []
+  },
+  "move_periodic": {
+   "type": "move_periodic",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/move_periodic-13682554.html",
+   "groupType": "moveCommand",
+   "name": "Move Periodic",
+   "color": "#E87C2E",
+   "enableHighlight": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "annotation": "",
+   "canDrop": false,
+   "isBookmarked": false,
+   "properties": {
+    "annotation": "",
+    "coordinates": 0,
+    "operatingMode": "sync",
+    "operationCondition": "amplitude",
+    "repeatNumber": 1,
+    "accelerationTime": 0,
+    "amplitude": {
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "orientationType": 1
+    },
+    "period": {
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "a": 0,
+     "b": 0,
+     "c": 0,
+     "orientationType": 1
+    },
+    "errorCoordinate": ""
+   },
+   "disabled": false,
+   "checked": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "isError": false,
+   "childrens": []
+  },
+  "move_spiral": {
+   "type": "move_spiral",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/move_spiral-13682549.html",
+   "groupType": "moveCommand",
+   "name": "Move Spiral",
+   "color": "#E87C2E",
+   "enableHighlight": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "annotation": "",
+   "canDrop": false,
+   "isBookmarked": false,
+   "properties": {
+    "annotation": "",
+    "coordinates": 0,
+    "speed": {
+     "tabIndex": 0,
+     "global": {
+      "linear": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 250
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 1000
+       }
+      }
+     },
+     "local": {
+      "linear": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 250
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 1000
+       }
+      }
+     },
+     "tabTime": {
+      "time": 1
+     }
+    },
+    "operatingMode": "sync",
+    "axis": "DR_AXIS_X",
+    "errorCoordinate": "",
+    "targetPosition": "max_radius",
+    "mod": "absolute",
+    "posx": {
+     "a": 0,
+     "b": 0,
+     "c": 0
+    },
+    "rad_dir": "DR_SPIRAL_OUTWARD",
+    "rot_dir": "DR_ROT_FORWARD",
+    "radius": 0,
+    "ra": "DR_MV_RA_DUPLICATE",
+    "errors": {
+     "maxRadius": null,
+     "maxAxialDistance": null,
+     "revolution": null
+    }
+   },
+   "disabled": false,
+   "checked": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isError": false,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "moveb": {
+   "type": "moveb",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/moveb-13682544.html",
+   "groupType": "moveCommand",
+   "name": "Move B",
+   "color": "#E87C2E",
+   "enableHighlight": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "annotation": "",
+   "canDrop": false,
+   "isBookmarked": false,
+   "checked": false,
+   "isExpanded": true,
+   "addChildToEnd": true,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "properties": {
+    "annotation": "",
+    "coordinates": 0,
+    "positionChk": "absolute",
+    "speed": {
+     "tabIndex": 0,
+     "global": {
+      "linear": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 250
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 1000
+       }
+      },
+      "rotational": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 80.63
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 322.5
+       }
+      }
+     },
+     "local": {
+      "linear": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 250
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 1000
+       }
+      },
+      "rotational": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 80.63
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 322.5
+       }
+      }
+     },
+     "tabTime": {
+      "time": 1
+     }
+    },
+    "operatingMode": "sync",
+    "errorCoordinate": ""
+   },
+   "isError": false,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "movec": {
+   "type": "movec",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/movec-13682529.html",
+   "groupType": "moveCommand",
+   "name": "Move C",
+   "color": "#E87C2E",
+   "enableHighlight": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "annotation": "",
+   "canDrop": false,
+   "isBookmarked": false,
+   "checked": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "properties": {
+    "annotation": "",
+    "coordinates": 0,
+    "positionChk": "absolute",
+    "posx1": {
+     "poseName": "default",
+     "isSystemVar": false,
+     "orientationType": 1,
+     "errorSelectedName": ""
+    },
+    "posx2": {
+     "poseName": "default",
+     "isSystemVar": false,
+     "orientationType": 1,
+     "errorSelectedName": ""
+    },
+    "orientationValue": "teaching",
+    "speed": {
+     "tabIndex": 0,
+     "global": {
+      "linear": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 250
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 1000
+       }
+      },
+      "rotational": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 80.63
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 322.5
+       }
+      }
+     },
+     "local": {
+      "linear": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 250
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 1000
+       }
+      },
+      "rotational": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 80.63
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 322.5
+       }
+      }
+     },
+     "tabTime": {
+      "time": 1
+     }
+    },
+    "totalCircularAngle": 0,
+    "optionalAngle": 0,
+    "operatingMode": "sync",
+    "radius": 0,
+    "blendingMode": "duplicate",
+    "errorCoordinate": ""
+   },
+   "isError": false,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "movej": {
+   "type": "movej",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/movej-13682508.html",
+   "groupType": "moveCommand",
+   "name": "Move J",
+   "color": "#E87C2E",
+   "enableHighlight": true,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "annotation": "",
+   "canDrop": false,
+   "isBookmarked": false,
+   "checked": false,
+   "properties": {
+    "annotation": "",
+    "positionChk": "absolute",
+    "joint": {
+     "poseName": "default",
+     "isSystemVar": false
+    },
+    "speed": {
+     "tabIndex": 0,
+     "global": {
+      "linear": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 60
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 100
+       }
+      }
+     },
+     "local": {
+      "linear": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 60
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 100
+       }
+      }
+     },
+     "seperate": {
+      "j1": {
+       "velocity": 150,
+       "acceleration": 150
+      },
+      "j2": {
+       "velocity": 150,
+       "acceleration": 150
+      },
+      "j3": {
+       "velocity": 180,
+       "acceleration": 180
+      },
+      "j4": {
+       "velocity": 225,
+       "acceleration": 225
+      },
+      "j5": {
+       "velocity": 225,
+       "acceleration": 225
+      },
+      "j6": {
+       "velocity": 225,
+       "acceleration": 225
+      }
+     },
+     "tabTime": {
+      "time": 1
+     }
+    },
+    "operatingMode": "sync",
+    "radius": 0,
+    "tcpSpeedclamp": "global",
+    "velocity": -1,
+    "blendingMode": "duplicate"
+   },
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isError": false,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "movejx": {
+   "type": "movejx",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/movejx-13682520.html",
+   "groupType": "moveCommand",
+   "name": "Move JX",
+   "color": "#E87C2E",
+   "enableHighlight": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "annotation": "",
+   "canDrop": false,
+   "isBookmarked": false,
+   "checked": false,
+   "properties": {
+    "annotation": "",
+    "coordinates": 0,
+    "positionChk": "absolute",
+    "pos": {
+     "poseName": "default",
+     "orientationType": 1,
+     "isSystemVar": false,
+     "errorSelectedName": ""
+    },
+    "isToggleAutoCalculation": false,
+    "shoulder": 1,
+    "elbow": 1,
+    "wrist": 0,
+    "speed": {
+     "tabIndex": 0,
+     "global": {
+      "linear": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 60
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 100
+       }
+      }
+     },
+     "local": {
+      "linear": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 60
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 100
+       }
+      }
+     },
+     "tabTime": {
+      "time": 1
+     }
+    },
+    "operatingMode": "sync",
+    "radius": 0,
+    "blendingMode": "duplicate",
+    "errorCoordinate": "",
+    "tcpSpeedclamp": "global",
+    "velocity": -1
+   },
+   "disabled": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isError": false,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "movel": {
+   "type": "movel",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/movel-13682514.html",
+   "groupType": "moveCommand",
+   "name": "Move L",
+   "color": "#E87C2E",
+   "enableHighlight": true,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "annotation": "",
+   "canDrop": false,
+   "isBookmarked": false,
+   "checked": false,
+   "properties": {
+    "annotation": "",
+    "coordinates": 0,
+    "positionChk": "absolute",
+    "posx": {
+     "poseName": "default",
+     "isSystemVar": false,
+     "orientationType": 1,
+     "errorSelectedName": ""
+    },
+    "speed": {
+     "tabIndex": 0,
+     "global": {
+      "linear": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 250
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 1000
+       }
+      },
+      "rotational": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 80.63
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 322.5
+       }
+      }
+     },
+     "local": {
+      "linear": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 250
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 1000
+       }
+      },
+      "rotational": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 80.63
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 322.5
+       }
+      }
+     },
+     "tabTime": {
+      "time": 1
+     }
+    },
+    "operatingMode": "sync",
+    "radius": 0,
+    "blendingMode": "duplicate",
+    "errorCoordinate": ""
+   },
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isError": false,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "movesj": {
+   "type": "movesj",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/movesj-13682536.html",
+   "groupType": "moveCommand",
+   "name": "Move SJ",
+   "color": "#E87C2E",
+   "enableHighlight": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "annotation": "",
+   "canDrop": false,
+   "isBookmarked": false,
+   "checked": false,
+   "isExpanded": true,
+   "addChildToEnd": true,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "properties": {
+    "annotation": "",
+    "coordinates": 0,
+    "positionChk": "absolute",
+    "speed": {
+     "tabIndex": 0,
+     "global": {
+      "linear": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 60
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 100
+       }
+      }
+     },
+     "local": {
+      "linear": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 60
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "disabled": false,
+        "valueNumField": 100
+       }
+      }
+     },
+     "tabTime": {
+      "time": 1
+     }
+    },
+    "operatingMode": "sync"
+   },
+   "isError": false,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "movesjSegment": {
+   "type": "movesjSegment",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/movesj-13682536.html",
+   "groupType": "moveCommand",
+   "name": "Segment 1",
+   "color": "#E87C2E",
+   "enableHighlight": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "annotation": "",
+   "canDrop": false,
+   "isBookmarked": false,
+   "checked": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "properties": {
+    "joint": {
+     "poseName": "default",
+     "isSystemVar": false,
+     "errorSelectedName": ""
+    },
+    "positionChk": "absolute",
+    "coordinates": 0
+   },
+   "isError": false,
+   "propertyLabel": "Move SJ - Position 1",
+   "renderIndex": 0,
+   "path": "",
+   "id": "",
+   "childIds": [],
+   "parentId": "",
+   "childrens": []
+  },
+  "movesx": {
+   "type": "movesx",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/movesx-13682540.html",
+   "groupType": "moveCommand",
+   "name": "Move SX",
+   "color": "#E87C2E",
+   "enableHighlight": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "annotation": "",
+   "canDrop": false,
+   "isBookmarked": false,
+   "checked": false,
+   "isExpanded": true,
+   "addChildToEnd": true,
+   "properties": {
+    "annotation": "",
+    "coordinates": 0,
+    "speed": {
+     "tabIndex": 0,
+     "global": {
+      "linear": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 250
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 1000
+       }
+      },
+      "rotational": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 80.63
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 322.5
+       }
+      }
+     },
+     "local": {
+      "linear": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 250
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 1000
+       }
+      },
+      "rotational": {
+       "velocity": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 80.63
+       },
+       "acceleration": {
+        "valueSelect": {
+         "name": "default",
+         "value": 0,
+         "type": 1,
+         "isSystemVar": false,
+         "errorSelectedName": ""
+        },
+        "valueNumField": 322.5
+       }
+      }
+     },
+     "tabTime": {
+      "time": 1
+     }
+    },
+    "operatingMode": "sync",
+    "velOpt": "DR_MVS_VEL_NONE",
+    "positionChk": "absolute",
+    "errorCoordinate": ""
+   },
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isError": false,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "movesxSegment": {
+   "type": "movesxSegment",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/movesx-13682540.html",
+   "groupType": "moveCommand",
+   "name": "Segment 1",
+   "propertyLabel": "Move SX - Position 1",
+   "color": "#E87C2E",
+   "enableHighlight": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "annotation": "",
+   "canDrop": false,
+   "isBookmarked": false,
+   "checked": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "properties": {
+    "posx": {
+     "poseName": "default",
+     "isSystemVar": false,
+     "orientationType": 1,
+     "errorSelectedName": ""
+    },
+    "positionChk": "absolute",
+    "coordinates": 0
+   },
+   "isError": false,
+   "renderIndex": 0,
+   "path": "",
+   "id": "",
+   "childIds": [],
+   "parentId": "",
+   "childrens": []
+  },
+  "mwait": {
+   "type": "mwait",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/mwait-time-0-17147988.html",
+   "groupType": "moveCommand",
+   "name": "Wait Motion",
+   "color": "#E87C2E",
+   "enableHighlight": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "annotation": "",
+   "canDrop": false,
+   "properties": {
+    "waitTime": 0
+   },
+   "disabled": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "repeat": {
+   "type": "repeat",
+   "groupType": "flowControlCommand",
+   "name": "Repeat",
+   "annotation": "",
+   "color": "#678FBA",
+   "enableHighlight": true,
+   "isExpanded": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "properties": {
+    "repeatVariable": "NEW_VARIABLE",
+    "variableName": "",
+    "variableSelect": "default",
+    "isSystemVar": false,
+    "startValueNew": 0,
+    "startValueSelect": 0,
+    "endValueNew": 1,
+    "stepValueNew": 1,
+    "endValueSelect": 1,
+    "stepValueSelect": 1,
+    "isCustomIndexNew": false,
+    "customIndexNew": "",
+    "isCustomIndexSelect": false,
+    "customIndexSelect": "",
+    "iterationStatement": "",
+    "errorMsg": "",
+    "errorSelectedName": "",
+    "annotation": "",
+    "waitTime": 0,
+    "isWaitTimeToggleActive": false
+   },
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isError": false,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "set": {
+   "type": "set",
+   "groupType": "otherCommand",
+   "name": "Set",
+   "annotation": "",
+   "color": "#0D4E95",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "properties": {
+    "radioBtnChk": "tool_weight",
+    "coordinates": 0,
+    "toolWeightData": {
+     "symbol": "",
+     "tool": {
+      "cog": [
+       null,
+       null,
+       null
+      ],
+      "inertia": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "temporaryToolWeightData": {
+     "symbol": "",
+     "tool": {
+      "weight": 0,
+      "cog": [
+       0,
+       0,
+       0
+      ],
+      "inertia": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "toolCenterPoint": {
+     "symbol": "",
+     "tcp": {
+      "targetPose": [
+       null,
+       null,
+       null,
+       null,
+       null,
+       null
+      ]
+     }
+    },
+    "temporaryToolCenterPoint": {
+     "symbol": "",
+     "tcp": {
+      "targetPose": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "toolShape": "",
+    "speedOverride": 100,
+    "analogOutputSignal": {
+     "aoIndex": 0,
+     "aoName": "Voltage_Out[1]",
+     "aoValue": 0,
+     "aoType": "voltage"
+    },
+    "digitalOutputSignal": {
+     "doIndex": 0,
+     "doName": "Digital_Out[1]",
+     "doValue": 1,
+     "type": 0
+    },
+    "doSettingTime": {
+     "doTimeChk": false,
+     "doTimeStt": 1,
+     "doTimeValue": 1
+    },
+    "errorCoordinate": ""
+   },
+   "disabled": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": [],
+   "isError": false
+  },
+  "set_signal": {
+   "type": "set_signal",
+   "groupType": "signalCommand",
+   "name": "Set Signal",
+   "annotation": "",
+   "color": "#0D4E95",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/tp_log-message-8427352.html",
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "properties": {
+    "comment": "",
+    "annotation": ""
+   },
+   "disabled": false,
+   "signalType": 1,
+   "settingMethod": "default",
+   "defaultProperties": {
+    "digitalData": {
+     "doItems": [
+      {
+       "type": 0,
+       "gpioIndex": 0,
+       "name": "",
+       "isWaitTimeToggleActive": false,
+       "signalOn": false,
+       "waitTime": 0,
+       "signalOn2": true
+      }
+     ]
+    },
+    "analogData": {
+     "items": [
+      {
+       "portNo": 1,
+       "analogType": 1,
+       "analogValue": "0",
+       "variable": null,
+       "errors": {
+        "analogValue": "",
+        "variable": ""
+       }
+      }
+     ]
+    },
+    "ethernetIPData": {
+     "items": [
+      {
+       "dataType": 0,
+       "addressType": 1,
+       "signalAddress": "",
+       "value": "",
+       "variable": null,
+       "errors": {
+        "signalAddress": "",
+        "value": "",
+        "variable": ""
+       }
+      }
+     ]
+    },
+    "modbusTCPData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "502",
+     "dataType": "",
+     "signalAddress": "",
+     "slaveId": "255",
+     "multipleSignalAddress": [],
+     "startAddress": "",
+     "count": "1",
+     "value": "",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "variable": null,
+     "waitTime": 0,
+     "isWaitTimeToggleActive": false,
+     "selectedAddressInMultiple": -1,
+     "isSetInitialValue": true,
+     "errors": {
+      "signalAddress": "",
+      "multipleSignalAddress": [],
+      "slaveId": "",
+      "value": "",
+      "multipleValue": [],
+      "connectionName": "",
+      "startAddress": "",
+      "count": "",
+      "commandIdOfConnectionName": "",
+      "variable": ""
+     }
+    },
+    "modbusRTUData": {
+     "baudRate": 115200,
+     "byteSize": 8,
+     "portType": "",
+     "parityBit": 0,
+     "stopBit": 1,
+     "dataType": null,
+     "signalAddress": null,
+     "slaveId": null,
+     "multipleSignalAddress": [],
+     "multipleValue": [],
+     "count": 1,
+     "value": "",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "variable": null,
+     "serialList": null,
+     "waitTime": 0,
+     "isWaitTimeToggleActive": false,
+     "selectedAddressInMultiple": -1,
+     "isSetInitialValue": true,
+     "errors": {
+      "signalAddress": "",
+      "multipleSignalAddress": [],
+      "slaveId": "",
+      "value": "",
+      "multipleValue": [],
+      "connectionName": "",
+      "startAddress": "",
+      "count": "",
+      "commandIdOfConnectionName": "",
+      "variable": ""
+     }
+    },
+    "focasData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "8193",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "timeout": "0.01",
+     "hasTimeout": true,
+     "addressType": "",
+     "startAddress": "",
+     "bitOffset": "0",
+     "dataType": 0,
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": ""
+     }
+    },
+    "tcpClientData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "502",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "isDataSizeActive": false,
+     "isWaitTimeActive": true,
+     "dataSize": "",
+     "waitTime": "0.01",
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": "",
+      "dataSize": "",
+      "waitTime": ""
+     }
+    },
+    "tcpServerData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "1024",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "isDataSizeActive": false,
+     "isWaitTimeActive": true,
+     "dataSize": "",
+     "waitTime": "0.01",
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": "",
+      "dataSize": "",
+      "waitTime": "",
+      "port": ""
+     }
+    },
+    "serialData": {
+     "baudRate": 115200,
+     "byteSize": 8,
+     "portType": "",
+     "parityBit": 0,
+     "stopBit": 1,
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "serialList": null,
+     "isDataSizeActive": false,
+     "isWaitTimeActive": true,
+     "dataSize": "",
+     "waitTime": "0.01",
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": "",
+      "dataSize": "",
+      "waitTime": ""
+     }
+    }
+   },
+   "moduleProperties": {
+    "digitalData": {
+     "doItems": [
+      {
+       "type": 0,
+       "gpioIndex": 0,
+       "name": "",
+       "isWaitTimeToggleActive": false,
+       "signalOn": false,
+       "waitTime": 0,
+       "signalOn2": true
+      }
+     ]
+    },
+    "analogData": {
+     "items": [
+      {
+       "portNo": 1,
+       "analogType": 1,
+       "analogValue": "0",
+       "variable": null,
+       "errors": {
+        "analogValue": "",
+        "variable": ""
+       }
+      }
+     ]
+    },
+    "ethernetIPData": {
+     "items": [
+      {
+       "dataType": 0,
+       "addressType": 1,
+       "signalAddress": "",
+       "value": "",
+       "variable": null,
+       "errors": {
+        "signalAddress": "",
+        "value": "",
+        "variable": ""
+       }
+      }
+     ]
+    },
+    "modbusTCPData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "502",
+     "dataType": "",
+     "signalAddress": "",
+     "slaveId": "255",
+     "multipleSignalAddress": [],
+     "startAddress": "",
+     "count": "1",
+     "value": "",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "variable": null,
+     "waitTime": 0,
+     "isWaitTimeToggleActive": false,
+     "selectedAddressInMultiple": -1,
+     "isSetInitialValue": true,
+     "errors": {
+      "signalAddress": "",
+      "multipleSignalAddress": [],
+      "slaveId": "",
+      "value": "",
+      "multipleValue": [],
+      "connectionName": "",
+      "startAddress": "",
+      "count": "",
+      "commandIdOfConnectionName": "",
+      "variable": ""
+     }
+    },
+    "modbusRTUData": {
+     "baudRate": 115200,
+     "byteSize": 8,
+     "portType": "",
+     "parityBit": 0,
+     "stopBit": 1,
+     "dataType": null,
+     "signalAddress": null,
+     "slaveId": null,
+     "multipleSignalAddress": [],
+     "multipleValue": [],
+     "count": 1,
+     "value": "",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "variable": null,
+     "serialList": null,
+     "waitTime": 0,
+     "isWaitTimeToggleActive": false,
+     "selectedAddressInMultiple": -1,
+     "isSetInitialValue": true,
+     "errors": {
+      "signalAddress": "",
+      "multipleSignalAddress": [],
+      "slaveId": "",
+      "value": "",
+      "multipleValue": [],
+      "connectionName": "",
+      "startAddress": "",
+      "count": "",
+      "commandIdOfConnectionName": "",
+      "variable": ""
+     }
+    },
+    "focasData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "8193",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "timeout": "0.01",
+     "hasTimeout": true,
+     "addressType": "",
+     "startAddress": "",
+     "bitOffset": "0",
+     "dataType": 0,
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": ""
+     }
+    },
+    "tcpClientData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "502",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "isDataSizeActive": false,
+     "isWaitTimeActive": true,
+     "dataSize": "",
+     "waitTime": "0.01",
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": "",
+      "dataSize": "",
+      "waitTime": ""
+     }
+    },
+    "tcpServerData": {
+     "ipAddress": [
+      "127",
+      "0",
+      "0",
+      "1"
+     ],
+     "port": "1024",
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "isDataSizeActive": false,
+     "isWaitTimeActive": true,
+     "dataSize": "",
+     "waitTime": "0.01",
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": "",
+      "dataSize": "",
+      "waitTime": "",
+      "port": ""
+     }
+    },
+    "serialData": {
+     "baudRate": 115200,
+     "byteSize": 8,
+     "portType": "",
+     "parityBit": 0,
+     "stopBit": 1,
+     "connectionName": "",
+     "justDuplicatedConnectionName": false,
+     "commandIdOfConnectionName": "",
+     "value": "",
+     "variable": null,
+     "serialList": null,
+     "isDataSizeActive": false,
+     "isWaitTimeActive": true,
+     "dataSize": "",
+     "waitTime": "0.01",
+     "errors": {
+      "connectionName": "",
+      "commandIdOfConnectionName": "",
+      "value": "",
+      "variable": "",
+      "dataSize": "",
+      "waitTime": ""
+     }
+    }
+   },
+   "moduleName": "",
+   "packageName": "",
+   "iconPath": "",
+   "uninstalled": false,
+   "deviceName": "",
+   "alias": "",
+   "aliasUniqueId": "",
+   "deviceModuleData": "",
+   "errors": {},
+   "createdAt": "",
+   "isPasted": false,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "stop": {
+   "type": "stop",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/stop-st_mode-20284306.html",
+   "groupType": "moveCommand",
+   "name": "Stop Motion",
+   "color": "#E87C2E",
+   "enableHighlight": true,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "annotation": "",
+   "canDrop": false,
+   "isBookmarked": false,
+   "checked": false,
+   "properties": {
+    "stopMode": "QSTOP"
+   },
+   "disabled": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "sub": {
+   "type": "sub",
+   "groupType": "flowControlCommand",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/function-syntax-8428056.html",
+   "name": "Sub",
+   "annotation": "",
+   "color": "#678FBA",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "canDrop": true,
+   "isExpanded": true,
+   "isMainLevel": true,
+   "properties": {
+    "subroutineName": "",
+    "errorMsg": ""
+   },
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "sub_task": {
+   "type": "sub_task",
+   "groupType": "flowControlCommand",
+   "name": "Sub Task",
+   "annotation": "",
+   "color": "#678FBA",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "isExpanded": true,
+   "isMainLevel": true,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "properties": {
+    "annotation": "",
+    "executionName": "",
+    "loadTaskFileName": "",
+    "taskFileId": "",
+    "sync": false,
+    "errorMsgTaskName": "",
+    "errorMsgTaskFile": "",
+    "isMigrateTaskFile": false,
+    "isDeleted": false,
+    "unlock": false
+   },
+   "isShowParameterList": true,
+   "index": 3,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "thread": {
+   "type": "thread",
+   "groupType": "flowControlCommand",
+   "name": "Thread",
+   "annotation": "",
+   "color": "#678FBA",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "isMainLevel": true,
+   "isExpanded": true,
+   "properties": {
+    "threadName": "",
+    "errorMsg": "",
+    "waitTime": 0.01,
+    "lineMonitoring": true
+   },
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isShowParameterList": true,
+   "index": 4,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "thread_run": {
+   "type": "thread_run",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/thread_run-th_func_name-loop-false-8427370.html",
+   "groupType": "flowControlCommand",
+   "name": "Run Thread",
+   "annotation": "",
+   "color": "#678FBA",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "properties": {
+    "executionName": "",
+    "errorMsg": "",
+    "threadName": "",
+    "isRepeat": "true"
+   },
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "thread_stop": {
+   "type": "thread_stop",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/thread_stop-th_id-8427373.html",
+   "groupType": "flowControlCommand",
+   "name": "Kill Thread",
+   "annotation": "",
+   "color": "#678FBA",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "properties": {
+    "executionName": ""
+   },
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "tp_get_user_input": {
+   "type": "tp_get_user_input",
+   "groupType": "flowControlCommand",
+   "name": "User Input",
+   "annotation": "",
+   "color": "#678FBA",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/tp_get_user_input-message-input_type-8427358.html",
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "properties": {
+    "dataType": "Integer",
+    "popupMessage": "",
+    "variableName": "",
+    "labelOfTrue": "True",
+    "labelOfFalse": "False",
+    "errors": {
+     "labelOfTrue": "",
+     "labelOfFalse": "",
+     "variableName": "",
+     "popupMessage": ""
+    }
+   },
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "tp_log": {
+   "type": "tp_log",
+   "groupType": "otherCommand",
+   "name": "Comment",
+   "annotation": "",
+   "color": "#0D4E95",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/tp_log-message-8427352.html",
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "properties": {
+    "comment": ""
+   },
+   "disabled": false,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "tp_popup": {
+   "type": "tp_popup",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/tp_popup-message-pm_type-dr_pm_message-button_type-0-8427342.html",
+   "groupType": "otherCommand",
+   "name": "Popup",
+   "annotation": "",
+   "color": "#0D4E95",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "properties": {
+    "popupType": 0,
+    "message": null
+   },
+   "disabled": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "wait": {
+   "type": "wait",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/wait-time-8427392.html",
+   "groupType": "flowControlCommand",
+   "name": "Wait",
+   "annotation": "",
+   "color": "#678FBA",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "properties": {
+    "time": 0,
+    "singleLine": "",
+    "waitType": "Wait time",
+    "errorSelectedName": "",
+    "digitalInputs": {
+     "waitTime": 0,
+     "isWaitTimeToggleActive": false,
+     "conditions": [
+      {
+       "digitalInputData": {
+        "portIndex": 0,
+        "value": 0,
+        "portName": "Digital_In[1]",
+        "portType": 0,
+        "comparisonOperator": "=="
+       },
+       "signalType": "Wait DI"
+      }
+     ]
+    },
+    "analogInputs": {
+     "waitTime": 0,
+     "isWaitTimeToggleActive": false,
+     "conditions": [
+      {
+       "portIndex": 0,
+       "comparisonOperator": "<=",
+       "portName": "Analog_In[1]",
+       "value": 0,
+       "portType": 0
+      }
+     ]
+    }
+   },
+   "isError": false,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "wait_manual_guide": {
+   "type": "wait_manual_guide",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/wait_manual_guide-17148090.html",
+   "groupType": "advancedCommand",
+   "name": "Hand Guide",
+   "annotation": "",
+   "color": "#9747FF",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "EMPTY",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "properties": {},
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "wait_nudge": {
+   "type": "wait_nudge",
+   "urlManual": "https://manual.doosanrobotics.com/help/programming/2.9/publish/en_us/wait_nudge-17148103.html",
+   "groupType": "advancedCommand",
+   "name": "Nudge",
+   "annotation": "",
+   "color": "#9747FF",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "EMPTY",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "properties": {
+    "delayTime": 2,
+    "inputForce": 10
+   },
+   "disabled": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  },
+  "weightMeasure": {
+   "type": "weightMeasure",
+   "groupType": "otherCommand",
+   "name": "Weight Measure",
+   "annotation": "",
+   "color": "#0D4E95",
+   "enableHighlight": true,
+   "isBookmarked": false,
+   "checked": false,
+   "propertyType": "PARAMETERS",
+   "canAddMoreProperty": false,
+   "canDrop": false,
+   "properties": {
+    "variableSystem": "",
+    "isSystemVar": false,
+    "type": 3,
+    "value": "",
+    "errorSelectedName": ""
+   },
+   "disabled": false,
+   "skipPoint": false,
+   "breakPoint": false,
+   "supress": false,
+   "elapseTime": 0,
+   "isError": false,
+   "isShowParameterList": true,
+   "index": 2,
+   "path": "",
+   "renderIndex": 0,
+   "unsupported": false,
+   "childIds": [],
+   "id": "",
+   "parentId": "",
+   "childrens": []
+  }
+ }
+}

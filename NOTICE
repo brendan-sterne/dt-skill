@@ -1,0 +1,10 @@
+dt-skill
+Copyright 2026 brendan-sterne
+
+This product includes software developed by brendan-sterne.
+Unaffiliated with Doosan Robotics Inc. "Doosan Robotics", "Dr.Dart" and "Dr.Dart-Platform" are
+trademarks of their respective owner and are used only to describe compatibility.
+
+skills/doosan-dt-tasks/scripts/block_defaults.json and the files in tests/fixtures/ are, or are
+derived from, task files exported by Dr.Dart-Platform's Task Editor. They are included so the
+tools can be checked against what the application writes.
